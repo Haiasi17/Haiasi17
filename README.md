@@ -313,3 +313,40 @@ I believe engineering is a lifelong learning process. My goal is to continuously
 </div>
 
 ---
+
+
+
+## 🤝 Let's Connect
+
+I am open to full-time engineering and technology opportunities, professional networking, technical collaboration, and open-source development.
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/isaiahrogers-ce)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Haiasi17)
+
+</div>
+
+### 💼 Career Interests
+
+- Computer Engineering
+- Embedded Systems Engineering
+- Software Engineering & Development
+- Systems Engineering
+- Hardware Engineering
+- Information Technology
+- Networking & Cybersecurity
+
+### 📍 Location & Availability
+
+- Relocating to Houston, Texas
+- Open to on-site, hybrid, and remote opportunities
+- Seeking full-time engineering and technology positions
+
+<div align="center">
+
+**Let's connect, collaborate, and build technology that makes a difference.**
+
+</div>
+
+---

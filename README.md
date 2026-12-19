@@ -143,3 +143,110 @@ I am dedicated to continuously expanding my technical knowledge, developing prac
 </table>
 
 ---
+
+
+## 🚀 Engineering Projects & Practical Experience
+
+My academic and independent engineering experience spans embedded systems, hardware design, software development, computer architecture, and network security.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔌 Embedded Motor Speed Control
+
+**Technologies:** Arduino, C/C++, FreeRTOS, PID
+
+- Real-time task scheduling
+- Infrared sensor-based RPM measurement
+- Motor control and feedback systems
+- LCD interfacing and user input
+- Hardware troubleshooting
+
+**Status:** Academic prototype developed; further refinement planned
+
+</td>
+<td width="50%" valign="top">
+
+### 🧩 FPGA & Digital System Design
+
+**Technologies:** VHDL, Vivado, Digital Logic
+
+- Combinational and sequential logic
+- Hardware description languages
+- Digital system modeling
+- Circuit simulation and verification
+
+**Status:** Academic design experience
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚡ Electronic Circuit Design
+
+**Technologies:** Analog Electronics, Semiconductors
+
+- MOSFET and BJT circuit analysis
+- CMOS and digital electronics
+- Electronic circuit characterization
+- Hardware testing and troubleshooting
+
+**Status:** Academic laboratory experience
+
+</td>
+<td width="50%" valign="top">
+
+### 🖥️ Microprocessor & Embedded Programming
+
+**Technologies:** ARM Assembly, C/C++, Microcontrollers
+
+- Low-level programming
+- Processor architecture
+- Register and memory operations
+- Hardware and software interfacing
+
+**Status:** Academic programming experience
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💻 Software & Operating Systems
+
+**Technologies:** C/C++, Algorithms, Operating Systems
+
+- Data structures and algorithms
+- Process and thread management
+- CPU scheduling concepts
+- Memory management
+- Software debugging
+
+**Status:** Academic coursework and technical experience
+
+</td>
+<td width="50%" valign="top">
+
+### 🔐 Networking & Cryptography
+
+**Technologies:** TCP/IP, Wireless Networks, Cryptography
+
+- Encryption and decryption algorithms
+- Network communication protocols
+- Data integrity verification
+- Wireless and mobile networking
+- Network security principles
+
+**Status:** Academic coursework and technical experience
+
+</td>
+</tr>
+</table>
+
+### 📂 Portfolio Documentation
+
+I am expanding this portfolio with dedicated repositories containing source code, engineering documentation, system architecture, circuit diagrams, simulations, testing results, and technical demonstrations.
+
+---

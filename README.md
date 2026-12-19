@@ -250,3 +250,38 @@ My academic and independent engineering experience spans embedded systems, hardw
 I am expanding this portfolio with dedicated repositories containing source code, engineering documentation, system architecture, circuit diagrams, simulations, testing results, and technical demonstrations.
 
 ---
+
+
+
+## 📚 Continuous Learning & Professional Development
+
+I believe engineering is a lifelong learning process. My goal is to continuously strengthen my technical foundation while developing practical, industry-relevant skills through independent study, hands-on projects, and professional collaboration.
+
+### 🎯 Technical Development Roadmap
+
+| Learning Area | Development Focus |
+| :--- | :--- |
+| 🔌 Embedded Systems | ARM Architecture, FreeRTOS, Firmware Development |
+| 💻 Software Engineering | Advanced C/C++, Python, Data Structures, Design Patterns |
+| 🧩 Hardware Engineering | FPGA Development, VHDL, Digital Circuit Design |
+| 🖥️ Systems Programming | Linux, Multithreading, Memory Management |
+| 🔐 Cybersecurity | Cryptography, Network Security, Secure Programming |
+| 📡 IoT & Automation | Connected Devices, Sensor Integration, Control Systems |
+| 🛠️ Development Practices | Git, GitHub, CI/CD, Software Testing |
+
+### 🎯 Professional Goals
+
+- Develop reliable and efficient hardware and software solutions.
+- Build a diverse portfolio of real-world engineering projects.
+- Strengthen my understanding of industry-standard development practices.
+- Contribute to open-source engineering and software projects.
+- Collaborate with engineers, developers, and technology professionals.
+- Continuously improve my technical and professional capabilities.
+
+<div align="center">
+
+**Learn. Design. Build. Test. Improve. Repeat.**
+
+</div>
+
+---

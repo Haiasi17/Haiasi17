@@ -68,3 +68,78 @@ I am dedicated to continuously expanding my technical knowledge, developing prac
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
+
+
+
+## ⚡ Engineering Expertise
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔌 Embedded Systems Engineering
+- Microcontroller programming and interfacing
+- Real-time operating systems (RTOS)
+- Sensor integration and data acquisition
+- PID control and motor control systems
+- Hardware and software integration
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 Software Engineering
+- Object-oriented programming
+- Data structures and algorithms
+- Software design and development
+- Debugging and troubleshooting
+- Problem-solving and optimization
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧩 Hardware & Digital Design
+- Digital logic and circuit design
+- VHDL and FPGA development
+- Combinational and sequential circuits
+- Semiconductor devices and electronics
+- Computer architecture
+
+</td>
+<td width="50%" valign="top">
+
+### 🖥️ Systems Engineering
+- Operating system fundamentals
+- Process and thread management
+- CPU scheduling and memory management
+- System integration
+- Technical diagnostics and troubleshooting
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔐 Networking & Cybersecurity
+- TCP/IP and network protocols
+- Wireless and mobile networks
+- Cryptographic algorithms
+- Network security fundamentals
+- Secure communication principles
+
+</td>
+<td width="50%" valign="top">
+
+### 📡 IoT & Intelligent Systems
+- Internet of Things fundamentals
+- Connected embedded devices
+- Sensor-based applications
+- Hardware communication interfaces
+- Automation and control systems
+
+</td>
+</tr>
+</table>
+
+---

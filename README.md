@@ -350,3 +350,24 @@ I am open to full-time engineering and technology opportunities, professional ne
 </div>
 
 ---
+
+
+
+<div align="center">
+
+## 💡 My Engineering Philosophy
+
+*Technology is more than writing code or designing circuits. It is about understanding problems, creating solutions, and continuously improving the world through innovation.*
+
+**Think critically. Design intelligently. Build purposefully.**
+
+---
+
+### Thank You for Visiting My Profile!
+
+I appreciate your interest in my engineering journey.
+Feel free to explore my repositories, connect with me, and follow my continued growth as an engineer.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0052CC,100:00B4D8&height=130&section=footer" width="100%" alt="Profile Footer" />
+
+</div>

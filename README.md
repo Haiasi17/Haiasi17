@@ -25,3 +25,46 @@ I am dedicated to continuously expanding my technical knowledge, developing prac
 - 🤝 Open to full-time engineering and technology opportunities
 
 ---
+
+
+
+## 🛠️ Technical Skills & Technologies
+
+### 💻 Programming & Hardware Description Languages
+
+![C](https://img.shields.io/badge/C-555555?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![VHDL](https://img.shields.io/badge/VHDL-69469C?style=for-the-badge)
+![ARM Assembly](https://img.shields.io/badge/ARM_Assembly-0091BD?style=for-the-badge&logo=arm&logoColor=white)
+
+### ⚙️ Embedded Systems & Hardware
+
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-268447?style=for-the-badge)
+![FPGA](https://img.shields.io/badge/FPGA-A92323?style=for-the-badge)
+![ARM](https://img.shields.io/badge/ARM-0091BD?style=for-the-badge&logo=arm&logoColor=white)
+![Microcontrollers](https://img.shields.io/badge/Microcontrollers-475569?style=for-the-badge)
+![Digital Logic](https://img.shields.io/badge/Digital_Logic-3454A1?style=for-the-badge)
+
+### 🔧 Development Tools & Environments
+
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![Vivado](https://img.shields.io/badge/AMD_Vivado-A92323?style=for-the-badge&logo=amd&logoColor=white)
+![Arduino IDE](https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+
+### 🌐 Systems, Networking & Security
+
+![Operating Systems](https://img.shields.io/badge/Operating_Systems-00599C?style=for-the-badge)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-0077B5?style=for-the-badge)
+![Cryptography](https://img.shields.io/badge/Cryptography-6842A0?style=for-the-badge)
+![Network Security](https://img.shields.io/badge/Network_Security-26734D?style=for-the-badge)
+![Computer Architecture](https://img.shields.io/badge/Computer_Architecture-34495E?style=for-the-badge)
+
+### 🌱 Currently Developing
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---

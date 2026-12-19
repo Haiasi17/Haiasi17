@@ -285,3 +285,31 @@ I believe engineering is a lifelong learning process. My goal is to continuously
 </div>
 
 ---
+
+
+
+## 📊 GitHub Statistics & Activity
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Haiasi17&show_icons=true&theme=github_dark&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&bg_color=0D1117" alt="GitHub Statistics" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haiasi17&layout=compact&theme=github_dark&hide_border=true&title_color=38BDF8&text_color=C9D1D9&bg_color=0D1117" alt="Most Used Languages" />
+
+</div>
+
+<div align="center">
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Haiasi17&theme=github-dark-blue&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Contribution Streak" />
+
+</div>
+
+### 📈 Contribution Activity
+
+<div align="center">
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Haiasi17&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true" alt="GitHub Activity Graph" />
+
+</div>
+
+---
